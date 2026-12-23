@@ -1,2 +1,2 @@
-# Vision AI
-Browser-based object detection using TensorFlow.js and COCO-SSD Lite MobileNet V2. Upload images or use a webcam, adjust confidence and export detection results as CSV. Run `npm start` and open http://localhost:3000. Webcam requires HTTPS or localhost. Model assets require internet access. No custom model training or face recognition is claimed.
+# Vision AI — YOLOv8n
+Browser-based object detection with Ultralytics YOLOv8n and ONNX Runtime Web (WASM). Supports image upload, webcam, confidence filtering, class-aware NMS and CSV export. Run `npm start` and open http://localhost:3000. Webcam requires HTTPS or localhost. Internet is required for runtime and model downloads. Pretrained COCO weights, not custom training. Model source: https://huggingface.co/unileon-robotics/YOLO8-ONNX (AGPL-3.0); upstream https://github.com/ultralytics/ultralytics. Review AGPL obligations before redistribution or commercial use.
