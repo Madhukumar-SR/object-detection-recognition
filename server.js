@@ -1,0 +1,1 @@
+const http=require('http'),fs=require('fs');http.createServer((req,res)=>{if(req.url==='/healthz'){res.end('ok');return}if(req.url!=='/'){res.writeHead(404);res.end('Not found');return}res.setHeader('Content-Type','text/html; charset=utf-8');fs.createReadStream(__dirname+'/index.html').pipe(res)}).listen(process.env.PORT||3000,'0.0.0.0');
