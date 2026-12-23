@@ -1,0 +1,2 @@
+# Vision AI
+Browser-based object detection using TensorFlow.js and COCO-SSD Lite MobileNet V2. Upload images or use a webcam, adjust confidence and export detection results as CSV. Run `npm start` and open http://localhost:3000. Webcam requires HTTPS or localhost. Model assets require internet access. No custom model training or face recognition is claimed.
