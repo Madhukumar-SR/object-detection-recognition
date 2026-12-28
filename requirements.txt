@@ -1,5 +1,5 @@
 fastapi
-uvicorn
-onnxruntime
+uvicorn[standard]
+ultralytics
 opencv-python-headless
-numpy
+lap>=0.5.12
